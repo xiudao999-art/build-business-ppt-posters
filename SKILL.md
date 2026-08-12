@@ -22,9 +22,9 @@ Use the user's reference before the default style. When no stronger reference ex
 
 ## Load the required guidance
 
-- For a PPT task, read `references/ppt-workflow.md`, `references/design-system.md`, `references/asset-and-evidence.md`, and `references/quality-control.md`.
+- For a PPT task, read `references/ppt-workflow.md`, `references/design-system.md`, `references/asset-and-evidence.md`, `references/quality-control.md`, and `references/layout-patterns.md`.
 - For a poster task, read `references/poster-workflow.md`, `references/design-system.md`, `references/asset-and-evidence.md`, and `references/quality-control.md`.
-- For a combined task, read all five references.
+- For a combined task, read all six references.
 - Also use the Presentations skill for PPTX creation or editing.
 - Read HyperFrames and Slideshow skills before authoring or changing a HyperFrames composition.
 - Use Media Use for local media resolution and treatment; use Imagegen only for visuals that cannot be sourced or extracted appropriately.
